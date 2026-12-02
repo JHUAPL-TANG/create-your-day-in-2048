@@ -1,0 +1,12 @@
+{
+  "autonomous": "tech",
+  "climate": "system",
+  "education": "system",
+  "gardening": "shared",
+  "geography": "system",
+  "kitchen": "tech",
+  "trucking": "shared",
+  "vacation": "shared",
+  "wealth": "system",
+  "wearable": "tech"
+}
